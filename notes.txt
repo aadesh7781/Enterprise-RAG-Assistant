@@ -195,7 +195,7 @@ Because a vector database is primarily for similarity retrieval. Users, permissi
 AWS deployment target
 Frontend hosting
 
-React application
+Streamlit application
 
 
 Compute
