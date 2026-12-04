@@ -7,7 +7,6 @@ Our project will be a full-stack, secure enterprise knowledge assistant with:
 - LLM: Groq.
 - Deployment: Docker + AWS.
 We'll build this as a modular monolith, not a collection of microservices. This keeps development and deployment manageable while preserving clear boundaries between components. We can split services later if scale or operational requirements justify it.
-
 1. Product Requirements Document (PRD)
 1.1 Problem statement
 Companies store important information across PDFs, policies, reports and internal documents.
