@@ -9,7 +9,7 @@ The system combines document-level authorization, hybrid retrieval, reranking, a
 
 > **Note:** The live demo currently uses HTTP. The EC2 public IP is dynamically assigned and may change. Do not submit sensitive information through the demo.
 
----
+--
 
 ## Table of Contents
 
