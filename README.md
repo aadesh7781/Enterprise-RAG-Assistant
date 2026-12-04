@@ -62,7 +62,7 @@ The system also implements document-level authorization to ensure users can only
 - Reciprocal Rank Fusion (RRF).
 - Maximal Marginal Relevance (MMR) for relevance and diversity.
 - Reranking of retrieved candidates.
-- Context-grounded response generation.
+- Context-grounded response generation. 
 
 ### 3. Authentication and Authorization
 - JWT-based authentication.
